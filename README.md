@@ -6,6 +6,10 @@ This is an MCP (Model Context Protocol) server that uses Google's Gemini API to 
 In addition to text prompts, you can optionally provide input images to guide the image generation process.
 Generated images are automatically compressed to reduce file size.
 
+<a href="https://glama.ai/mcp/servers/@creating-cat/gemini-image-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@creating-cat/gemini-image-mcp-server/badge" alt="gemini-image-mcp MCP server" />
+</a>
+
 ---
 
 ## Features
